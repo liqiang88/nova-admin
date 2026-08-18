@@ -1,0 +1,11 @@
+# ThinkPHP
+/vendor
+/.env
+/runtime
+*.log
+
+# IDE
+.idea
+.vscode
+*.swp
+.DS_Store

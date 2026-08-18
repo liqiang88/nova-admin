@@ -1,0 +1,20 @@
+# Nova Admin
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+.env
+
+# Backend
+tp-api/vendor/
+tp-api/.env
+tp-api/runtime/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/src/auto-imports.d.ts
+frontend/src/components.d.ts
