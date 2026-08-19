@@ -2,6 +2,10 @@
 
 通用后台管理系统（ThinkPHP 8 API + Vue3 Element Plus）。
 
+## 预览图
+nova-admin-preview.png
+![图片描述](nova-admin-preview.png)
+
 ## 已实现模块
 
 - 登录认证（账号密码 + 图形验证码）+ JWT
